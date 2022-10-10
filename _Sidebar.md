@@ -7,7 +7,9 @@
 * [Examples](https://observablehq.com/@d3/gallery)
 * [Tutorials](https://github.com/d3/d3/wiki/Tutorials)
 * [Plugins](https://github.com/d3/d3/wiki/Plugins)
+
 **Help**
+
 * [Stack Overflow](https://stackoverflow.com/questions/tagged/d3.js)
 * [Slack](https://d3js.slack.com/) ([Invite](https://d3-slackin.herokuapp.com/))
 * [Google Group](https://groups.google.com/group/d3-js)
