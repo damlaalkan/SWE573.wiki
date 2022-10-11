@@ -38,3 +38,6 @@ And you can see the example queries :
 
 To get help to build query you can use "Query Builder" feature https://query.wikidata.org/querybuilder/?uselang=en 
 
+![image](https://user-images.githubusercontent.com/28626390/195149868-0e414ffc-99d0-41c7-a3e3-75f9251cb795.png)
+
+
