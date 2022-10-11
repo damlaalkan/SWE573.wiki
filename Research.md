@@ -1,0 +1,24 @@
+Wikidata is a free and open knowledge base that can be read and edited by both humans and machines.
+Wikidata acts as central storage for the structured data of its Wikimedia sister projects including Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others.
+
+Wikidata also provides support to many other sites and services beyond just Wikimedia projects! The content of Wikidata is [available under a free license](https://creativecommons.org/publicdomain/zero/1.0/), [exported using standard formats](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Database_download), and [can be interlinked to other open data sets](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Data_access#How_can_I_get_data_out_of_Wikidata?) on the linked data web.
+
+For a complete starters’ guide, visit the [community portal](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Community_portal).
+Learn about Wikidata
+
+What is Wikidata? Read the [Wikidata introduction](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Introduction).
+Explore Wikidata by looking at a featured showcase item for author [Douglas Adams (Q42)](https://www.wikidata.org/wiki/Q42).
+Get started with Wikidata's [SPARQL query service](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:SPARQL_query_service/Wikidata_Query_Help).
+Contribute to Wikidata
+
+Learn to edit Wikidata: follow the [tutorials](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Tours).
+Work with other volunteers on a subject that interests you: [join a WikiProject](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:WikiProjects).
+Individuals and organizations can also [donate data](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Data_donation).
+Meet the Wikidata community
+
+Visit the [community portal](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Community_portal) or attend a [Wikidata event](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Events).
+Create a [user account](https://www.wikidata.org/wiki/Special:CreateAccount).
+Talk and ask questions on the [Project chat](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Project_chat), [Telegram groups](https://meta.wikimedia.org/wiki/Special:MyLanguage/Telegram#Wikidata), or the [live IRC chat](irc://irc.libera.chat/wikidata)[connect](https://web.libera.chat/?channel=#wikidata).
+Use data from Wikidata
+
+Learn how you can [retrieve and use data from Wikidata](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Data_access).
