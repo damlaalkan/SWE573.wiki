@@ -27,3 +27,14 @@ Learn how you can [retrieve and use data from Wikidata](https://www.wikidata.org
 __Wikidata Query Service__
 
 The Wikidata Query Service (WDQS) provides a way for tools to access Wikidata data, via a SPARQL API. See the beta at [http://query.wikidata.org/](https://query.wikidata.org/)
+
+You may find example SPARQL queries in Examples segment :
+
+![image](https://user-images.githubusercontent.com/28626390/195149528-80a35263-ca40-4553-b308-a857683352ad.png)
+
+And you can see the example queries :
+
+![image](https://user-images.githubusercontent.com/28626390/195149426-33253d17-f30b-4d97-a75a-b1f613393093.png)
+
+To get help to build query you can use "Query Builder" feature https://query.wikidata.org/querybuilder/?uselang=en 
+
