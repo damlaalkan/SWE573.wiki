@@ -40,4 +40,37 @@ To get help to build query you can use "Query Builder" feature https://query.wik
 
 ![image](https://user-images.githubusercontent.com/28626390/195149868-0e414ffc-99d0-41c7-a3e3-75f9251cb795.png)
 
+You may find an example query:
+
+
+![image](https://user-images.githubusercontent.com/28626390/195153113-4ad4ae05-c54b-409f-98fa-ca2c389bbd1b.png)
+
+Run the query:
+
+![image](https://user-images.githubusercontent.com/28626390/195153247-59d3e938-cb49-46f7-ad85-ed0da2f2d937.png)
+
+You may reach the dataset:
+
+![image](https://user-images.githubusercontent.com/28626390/195153317-82bf91ff-188d-410b-8369-0a284f0cc298.png)
+
+
+You may find the sample query in the below:
+
+SELECT DISTINCT ?item ?itemLabel WHERE {
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
+  {
+    SELECT DISTINCT ?item WHERE {
+      ?item p:P19 ?statement0.
+      ?statement0 (ps:P19/(wdt:P279*)) wd:Q406.
+      ?item p:P106 ?statement1.
+      ?statement1 (ps:P106/(wdt:P279*)) wd:Q177220.
+      ?item p:P21 ?statement2.
+      ?statement2 (ps:P21/(wdt:P279*)) wd:Q6581072.
+    }
+    LIMIT 100
+  }
+}
+
+
+
 
