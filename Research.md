@@ -56,20 +56,7 @@ You may reach the dataset:
 
 You may find the sample query in the below:
 
-SELECT DISTINCT ?item ?itemLabel WHERE {
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
-  {
-    SELECT DISTINCT ?item WHERE {
-      ?item p:P19 ?statement0.
-      ?statement0 (ps:P19/(wdt:P279*)) wd:Q406.
-      ?item p:P106 ?statement1.
-      ?statement1 (ps:P106/(wdt:P279*)) wd:Q177220.
-      ?item p:P21 ?statement2.
-      ?statement2 (ps:P21/(wdt:P279*)) wd:Q6581072.
-    }
-    LIMIT 100
-  }
-}
+![image](https://user-images.githubusercontent.com/28626390/195153539-de697af0-8a32-4c0c-8114-06cea72cf186.png)
 
 
 
