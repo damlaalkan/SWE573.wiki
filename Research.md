@@ -24,6 +24,6 @@ Use data from Wikidata
 Learn how you can [retrieve and use data from Wikidata](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Data_access).
 
 
-** Wikidata Query Service **
+__Wikidata Query Service__
 
 The Wikidata Query Service (WDQS) provides a way for tools to access Wikidata data, via a SPARQL API. See the beta at [http://query.wikidata.org/](https://query.wikidata.org/)
