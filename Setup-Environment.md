@@ -32,7 +32,7 @@ If you navigate to http://127.0.0.1:8000 or https://localhost:8000 you'll see th
 
 Django automatically installs the auth app when a new project is created. Look in the django_project/settings.py file under INSTALLED_APPS and you can see auth is one of several built-in apps Django has installed for us.
 
-## django_project/settings.py
+django_project/settings.py
 
 
     INSTALLED_APPS = [
@@ -53,7 +53,7 @@ Django automatically installs the auth app when a new project is created. Look i
 
 To use the auth app we need to add it to our project-level urls.py file. Make sure to add include on the second line. I've chosen to include the auth app at accounts/ but you can use any url pattern you want.
 
-# django_project/urls.py
+django_project/urls.py
 
     from django.contrib import admin
     from django.urls import path, include # new
@@ -100,7 +100,8 @@ This is a standard Django form using POST to send data and {% csrf_token %} tags
 
 Next update the settings.py file to tell Django to look for a templates folder at the project level. Update the DIRS setting within TEMPLATES as follows. This is a one-line change.
 
-# django_project/settings.py
+django_project/settings.py
+
     TEMPLATES = [
         {
             ...
@@ -111,8 +112,10 @@ Next update the settings.py file to tell Django to look for a templates folder a
 
 Our login functionality now works but to make it better we should specify where to redirect the user upon a successful login. In other words, once a user has logged in, where should they be sent on the site? We use the LOGIN_REDIRECT_URL setting to specify this route. At the bottom of the settings.py file add the following to redirect the user to the homepage.
 
-# django_project/settings.py
-LOGIN_REDIRECT_URL = "/"
+django_project/settings.py
+
+    LOGIN_REDIRECT_URL = "/"
+
 We're actually done at this point! If you now start up the Django server again with python manage.py runserver and navigate to our login page at http://127.0.0.1:8000/accounts/login/ you'll see the following.
 
 ![image](https://user-images.githubusercontent.com/28626390/200241200-7821d0d0-222d-46b1-bf23-e7f8a73eae74.png)
