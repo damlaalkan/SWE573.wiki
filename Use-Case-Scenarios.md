@@ -4,7 +4,7 @@ Damla is a Marketing Manager in the biggest bank in their country, she would lik
 
 ## Use Case No: 2
 
-Sevim is an influencer and shares funny videos on her blog regularly, she would like to keep videos in her archive to post them after a while for her followers. It is a challenge for her to keep them by tags and post them later.  
+Sevim is an influencer and shares funny videos on her blog regularly, she would like to keep videos in her archive to post them after a while for her followers. It is a challenge for her to keep them by tags and post them later.  She needs to do advanced search by date and category for video links to post them in easier way.
 
 ## Requirements
 
