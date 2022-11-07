@@ -117,5 +117,39 @@ We're actually done at this point! If you now start up the Django server again w
 
 ![image](https://user-images.githubusercontent.com/28626390/200241200-7821d0d0-222d-46b1-bf23-e7f8a73eae74.png)
 
+## Step by Step Login Process
+
+1. Home Page
+
+![image](https://user-images.githubusercontent.com/28626390/200242198-37a6bce1-fda9-4486-8e02-160357f336d9.png)
+
+2. Click "Login in" with admin username & password 
+
+![image](https://user-images.githubusercontent.com/28626390/200242305-ca79198b-757a-462a-aca5-528f774cae5b.png)
+
+3. See the logged in page
+
+![image](https://user-images.githubusercontent.com/28626390/200242428-9651b13d-c84f-43e4-beef-53903fad75d1.png)
+
+4. Log out 
+
+5. Go to Admin page http://localhost:8000/admin/login/?next=/admin/ 
+
+![image](https://user-images.githubusercontent.com/28626390/200242608-463b92bc-7440-4110-a21f-4780f1520026.png)
+
+6. Login with credentials 
+
+6. See the administration portal
+
+![image](https://user-images.githubusercontent.com/28626390/200242803-9c9dc165-7c66-4c59-964f-0e59c5cb7089.png)
+
+7. Add new user
+
+![image](https://user-images.githubusercontent.com/28626390/200242932-16ae0997-7ed6-48bd-974b-c2511869f430.png)
+
+8. Give more user details
+
+![image](https://user-images.githubusercontent.com/28626390/200243059-c884d85a-8568-422f-81b2-567664e0006e.png)
+
 
 
