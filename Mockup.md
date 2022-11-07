@@ -31,3 +31,8 @@
 
 ![image](https://user-images.githubusercontent.com/28626390/200253270-8b5a9cae-efab-4e6e-8731-4c9bc276eab2.png)
 
+2. Feed Page
+
+![image](https://user-images.githubusercontent.com/28626390/200255915-0c02154f-dee1-4a61-98d2-ab6f0d1a6eaa.png)
+
+
