@@ -11,7 +11,7 @@ python manage.py startapp dashboard
 Add it to settings.py:
 
 
-* INSTALLED_APPS = [
+*      INSTALLED_APPS = [
 *     "django.contrib.admin",
 *     "django.contrib.auth",
 *     "django.contrib.contenttypes",
@@ -19,7 +19,7 @@ Add it to settings.py:
 *     "django.contrib.messages",
 *     "django.contrib.staticfiles",
 *     **"dashboard",** #new
-* ]
+*      ]
 
 Then for creating profiles in the application create Profile class in models.py
 
