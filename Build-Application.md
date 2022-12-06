@@ -52,32 +52,34 @@ Show each post with features in Profile and Dashboard pages
 
 Connect home page, login, dashboard , profile and friends pages in html.
 
-Dashboard Page
+### PAGES
+
+**Dashboard Page**
 
 ![image](https://user-images.githubusercontent.com/28626390/205901457-47096206-4ffd-43ae-92d4-2f357a8f78df.png)
 
-Home Page
+**Home Page**
 
 ![image](https://user-images.githubusercontent.com/28626390/205902182-7fa3c840-ff9f-4e49-928a-2dc96c67b0ae.png)
 
-Login Page
+**Login Page**
 
 ![image](https://user-images.githubusercontent.com/28626390/205902245-42b105d0-b84d-433f-972b-4d480eff2229.png)
 
-Reset Password Page
+**Reset Password Page**
 
 ![image](https://user-images.githubusercontent.com/28626390/205902288-5b93a009-868a-4873-bea7-9475074c5152.png)
 
-Signup Page
+**Signup Page**
 
 
 ![image](https://user-images.githubusercontent.com/28626390/205902354-5610c830-81c0-41d1-99d3-cb1d69e1863d.png)
 
-Friends Page
+**Friends Page**
 
 ![image](https://user-images.githubusercontent.com/28626390/205902428-58dc92fa-e317-4961-89f7-6cb1da75a8f7.png)
 
-Profiles Page
+**Profiles Page**
 
 ![image](https://user-images.githubusercontent.com/28626390/205902696-306e7a1c-5baf-446b-9973-1215498e28f9.png)
 
