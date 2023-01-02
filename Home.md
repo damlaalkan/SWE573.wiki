@@ -9,7 +9,7 @@ __Why should you care?__ To interest on social media data collection and buildin
 
 __Get Started__
 1. Understand what this project use-cases (https://github.com/damlaalkan/SWE573/wiki/Use-Case-Scenarios) 
-2. [See the Mocup]([setup/Setup.md](https://github.com/damlaalkan/SWE573/wiki/Mockup))
+2. [See the Mocup]([setup/Setup.md][(https://github.com/damlaalkan/SWE573/wiki/Mockup](https://github.com/damlaalkan/SWE573/wiki/Mockup)))
 3. Setup Environment
 4. Run Locally
 
